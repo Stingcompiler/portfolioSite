@@ -1,0 +1,49 @@
+{
+  "_icons-Cfb_0Zs7.js": {
+    "file": "assets/icons-Cfb_0Zs7.js",
+    "name": "icons",
+    "imports": [
+      "_vendor-CAndwZye.js"
+    ]
+  },
+  "_ui-XEWfwr3S.js": {
+    "file": "assets/ui-XEWfwr3S.js",
+    "name": "ui",
+    "imports": [
+      "_vendor-CAndwZye.js"
+    ]
+  },
+  "_utils-1YkUV0gL.js": {
+    "file": "assets/utils-1YkUV0gL.js",
+    "name": "utils",
+    "imports": [
+      "_vendor-CAndwZye.js"
+    ]
+  },
+  "_vendor-CAndwZye.js": {
+    "file": "assets/vendor-CAndwZye.js",
+    "name": "vendor"
+  },
+  "index.html": {
+    "file": "assets/index.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "imports": [
+      "_ui-XEWfwr3S.js",
+      "_vendor-CAndwZye.js",
+      "_utils-1YkUV0gL.js",
+      "_icons-Cfb_0Zs7.js"
+    ],
+    "css": [
+      "assets/index.css"
+    ],
+    "assets": [
+      "assets/port.png"
+    ]
+  },
+  "src/assets/port.png": {
+    "file": "assets/port.png",
+    "src": "src/assets/port.png"
+  }
+}

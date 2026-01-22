@@ -1,0 +1,134 @@
+{
+    "nav": {
+        "home": "الرئيسية",
+        "about": "عني",
+        "skills": "المهارات",
+        "services": "الخدمات",
+        "projects": "المشاريع",
+        "contact": "تواصل معي",
+        "dashboard": "لوحة التحكم",
+        "login": "تسجيل الدخول",
+        "logout": "تسجيل الخروج"
+    },
+    "hero": {
+        "brand": " StingDev",
+        "greeting": "مرحباً، أنا",
+        "role": "مطور ويب فل ستاك",
+        "description": "أطوّر تطبيقات ويب حديثة تركز على الأداء وقابلية التوسع باستخدام Django وReact",
+        "cta_contact": "تواصل معي",
+        "cta_projects": "استعراض الأعمال"
+    },
+    "about": {
+        "title": "عني",
+        "location": "الموقع",
+        "status": "متاح للعمل",
+        "availability": "متاح ٢٤ ساعة",
+        "description": "مطور فل ستاك شغوف من الخرطوم، السودان. أتخصص في بناء تطبيقات ويب قوية باستخدام Django و Django REST Framework و React.",
+        "image_caption": "مطور فل ستاك",
+        "headline": "بناء منتجات رقمية بـ <1>شغف</1> ودقة.",
+        "stats": {
+            "exp": "خبرة",
+            "clients": "عملاء",
+            "speed": "سرعة",
+            "projects_done": "مشاريع مكتملة"
+        },
+        "highlights": {
+            "location": "الخرطوم، السودان",
+            "status": "متاح للعمل",
+            "availability": "دوام كامل / حر"
+        }
+    },
+    "skills": {
+        "title": "مهاراتي",
+        "subtitle": "التقنيات التي أعمل بها",
+        "frontend": "الواجهة الأمامية",
+        "backend": "الواجهة الخلفية",
+        "auth": "المصادقة",
+        "tools": "الأدوات والتحكم بالإصدارات",
+        "os": "أنظمة التشغيل"
+    },
+    "services": {
+        "title": "الخدمات",
+        "subtitle": "ما يمكنني بناؤه لك"
+    },
+    "projects": {
+        "title": "المشاريع",
+        "subtitle": "بعض أعمالي الحديثة",
+        "view_all": "عرض جميع المشاريع",
+        "view_demo": "معاينة مباشرة",
+        "view_code": "الكود المصدري",
+        "status": {
+            "completed": "مكتمل",
+            "ongoing": "جاري العمل",
+            "archived": "مؤرشف"
+        }
+    },
+    "contact": {
+        "title": "تواصل معي",
+        "subtitle": "لديك مشروع في بالك؟ دعنا نتحدث!",
+        "name": "اسمك",
+        "email": "بريدك الإلكتروني",
+        "phone": "الهاتف (اختياري)",
+        "subject": "الموضوع",
+        "message": "رسالتك",
+        "send": "إرسال الرسالة",
+        "sending": "جاري الإرسال...",
+        "success": "تم إرسال الرسالة بنجاح!",
+        "error": "فشل إرسال الرسالة. يرجى المحاولة مرة أخرى.",
+        "or_contact": "أو تواصل معي مباشرة عبر",
+        "location_title": "الموقع",
+        "location_value": "الخرطوم، السودان 🇸🇩",
+        "remote_availability": "متاح للعمل عن بعد عالمياً"
+    },
+    "dashboard": {
+        "title": "لوحة التحكم",
+        "welcome": "مرحباً بعودتك",
+        "stats": {
+            "projects": "إجمالي المشاريع",
+            "clients": "العملاء",
+            "messages": "الرسائل غير المقروءة",
+            "services": "الخدمات"
+        },
+        "recent_messages": "الرسائل الأخيرة",
+        "recent_projects": "المشاريع الأخيرة",
+        "menu": {
+            "overview": "نظرة عامة",
+            "projects": "المشاريع",
+            "clients": "العملاء",
+            "messages": "الرسائل",
+            "services": "الخدمات",
+            "settings": "الإعدادات"
+        }
+    },
+    "auth": {
+        "login": "تسجيل الدخول",
+        "username": "اسم المستخدم",
+        "password": "كلمة المرور",
+        "login_button": "دخول",
+        "logging_in": "جاري الدخول...",
+        "error": "اسم المستخدم أو كلمة المرور غير صحيحة",
+        "session_expired": "انتهت الجلسة",
+        "session_expired_message": "انتهت صلاحية جلستك. سيتم توجيهك لتسجيل الدخول خلال",
+        "seconds": "ثانية"
+    },
+    "common": {
+        "loading": "جاري التحميل...",
+        "error": "حدث خطأ",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "delete": "حذف",
+        "edit": "تعديل",
+        "create": "إنشاء",
+        "search": "بحث",
+        "no_results": "لا توجد نتائج",
+        "confirm_delete": "هل أنت متأكد من حذف هذا العنصر؟"
+    },
+    "footer": {
+        "description": "بناء تطبيقات ويب حديثة وقابلة للتوسع باستخدام Django و React.",
+        "quick_links": "روابط سريعة",
+        "connect": "تواصل معي",
+        "rights": "جميع الحقوق محفوظة.",
+        "made_with": "صنع بـ",
+        "location": "في الخرطوم، السودان"
+    }
+}
